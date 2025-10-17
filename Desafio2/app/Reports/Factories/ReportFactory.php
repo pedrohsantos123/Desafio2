@@ -24,7 +24,7 @@ class ReportFactory
                 return new PdfReport();
             case 'csv':
                 return new CsvReport();
-            case 'json': // 👈 novo caso adicionado
+            case 'json':
                 return new JsonReport();
             default:
                 throw new InvalidArgumentException("Tipo de relatório '{$type}' não suportado.");
